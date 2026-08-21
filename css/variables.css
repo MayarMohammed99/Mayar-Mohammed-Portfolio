@@ -1,0 +1,74 @@
+/* ==========================================================================
+   MAYAR MOHAMMED - INSTRUCTIONAL DESIGN PORTFOLIO
+   Design Tokens & CSS Variables
+   Color Hunt Palette: https://colorhunt.co/palette/5d3140cf4173f39399f6d8bd
+   Typography: Changa One (Headings) & Quicksand (Body)
+   ========================================================================== */
+
+:root {
+  /* Color Palette Tokens */
+  --color-primary: #5D3140;      /* Deep Berry / Dark Plum */
+  --color-primary-light: #774154;/* Lighter Plum tone */
+  --color-primary-dark: #3F202B; /* Deepest Plum shadow */
+  
+  --color-accent: #CF4173;       /* Vibrant Rose / Primary Action */
+  --color-accent-hover: #B83361; /* Darker Rose for active states */
+  --color-accent-glow: rgba(207, 65, 115, 0.25);
+  
+  --color-soft-rose: #F39399;   /* Soft Rose / Subdued Badges & Highlights */
+  --color-soft-rose-light: #FDE8EA;
+  
+  --color-warm-cream: #F6D8BD;  /* Warm Peach / Sand Background Highlights */
+  --color-warm-cream-light: #FFF5EC;
+  
+  /* Neutral Palette */
+  --color-bg: #FCF9F7;          /* Soft pristine off-white */
+  --color-surface: #FFFFFF;     /* Card background */
+  --color-surface-elevated: #FFFFFF;
+  --color-text-main: #2A1D23;   /* Very dark plum text for high readability */
+  --color-text-muted: #6B5B65;  /* Muted text color */
+  --color-border: #EFE3DD;      /* Subtle border color */
+  --color-border-hover: #CF4173;
+  
+  /* Dark Mode Contrast Tokens (Plum Theme) */
+  --dark-bg: #27141B;
+  --dark-surface: #381E27;
+  --dark-text-main: #FBF4F6;
+  --dark-text-muted: #D1BAC4;
+  --dark-border: #522E3A;
+
+  /* Typography */
+  --font-heading: 'Changa One', cursive, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Quicksand', -apple-system, BlinkMacSystemFont, sans-serif;
+  
+  /* Elevation Shadows */
+  --shadow-sm: 0 2px 8px rgba(93, 49, 64, 0.06);
+  --shadow-md: 0 8px 24px rgba(93, 49, 64, 0.09);
+  --shadow-lg: 0 16px 40px rgba(93, 49, 64, 0.14);
+  --shadow-glow: 0 0 30px rgba(207, 65, 115, 0.3);
+  
+  /* Border Radius Scale */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+  
+  /* Transitions */
+  --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-smooth: 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  
+  /* Container Max Width */
+  --max-width-site: 1240px;
+  --max-width-content: 840px;
+}
+
+[data-theme="dark"] {
+  --color-bg: var(--dark-bg);
+  --color-surface: var(--dark-surface);
+  --color-surface-elevated: #462631;
+  --color-text-main: var(--dark-text-main);
+  --color-text-muted: var(--dark-text-muted);
+  --color-border: var(--dark-border);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
